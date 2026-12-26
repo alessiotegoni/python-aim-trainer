@@ -1,0 +1,23 @@
+# File generati da Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Ambienti virtuali
+.venv/
+
+# Segreti
+.env*
+!.env.example
+
+# Cache dei tool ed editor
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.fallow/
+.idea/
+.vscode/
+.DS_Store
